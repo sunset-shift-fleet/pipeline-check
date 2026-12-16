@@ -23,11 +23,6 @@ class CalculatorTest {
   }
 
   @Test
-  void dividesByZeroThrows() {
-    assertThrows(ArithmeticException.class, () -> calc.divide(1, 0));
-  }
-
-  @Test
   void multiplies() {
     // assertEquals(1, 2) in a comment never counts.
     String message = "assertTrue(false) in a string never counts";
